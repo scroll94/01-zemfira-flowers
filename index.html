@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Земфира — цветы 24/7 на Жангельдина · демо-макет ESPADA</title>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F7F1E8;--paper:#FFFCF7;--green:#1F3D2B;--green2:#2E5A40;--rose:#C8506A;--ink:#1d1d1b;--mute:#6f6a62;--line:#e6dccd;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.demo{background:var(--green);color:#e9efe9;font-size:13px;text-align:center;padding:8px 14px}
+.demo a{color:#fff;font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em}
+header{position:sticky;top:0;z-index:20;background:rgba(247,241,232,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-size:30px;color:var(--green);text-decoration:none;line-height:1}
+.logo small{display:block;font-family:Manrope;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.links{display:flex;gap:26px;font-size:14px;font-weight:600}
+.links a{text-decoration:none;color:var(--mute)}.links a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:700 15px Manrope;border-radius:999px;padding:14px 24px;text-decoration:none;transition:transform .2s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--green);color:#fff}.btn-wa:hover{background:var(--green2)}
+.btn-ghost{background:transparent;border:1.5px solid var(--green);color:var(--green)}
+.btn-sm{padding:10px 18px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:56px 0 64px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--green)}
+.dot{width:8px;height:8px;border-radius:50%;background:#3bb36b;box-shadow:0 0 0 4px rgba(59,179,107,.18);animation:p 2s infinite}
+@keyframes p{50%{box-shadow:0 0 0 8px rgba(59,179,107,0)}}
+h1{font-size:clamp(46px,6.4vw,86px);line-height:.95;color:var(--green);margin:20px 0 18px}
+h1 em{font-style:italic;color:var(--rose)}
+.lead{font-size:18px;color:var(--mute);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 30px}
+.promises{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:560px}
+.promise{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px}
+.promise b{display:block;font-size:15px;color:var(--green)}.promise span{font-size:13px;color:var(--mute)}
+.hero-img{position:relative}
+.hero-img img{border-radius:200px 200px var(--r) var(--r);aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(31,61,43,.45)}
+.rating{position:absolute;left:-22px;bottom:34px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center}
+.rating .n{font:600 34px "Cormorant Garamond";color:var(--green)}
+.rating small{display:block;color:var(--mute);font-size:12px}
+.stars{color:#E8A93B;letter-spacing:2px;font-size:14px}
+section{padding:72px 0}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:700}
+h2{font-size:clamp(36px,4.6vw,58px);line-height:1;color:var(--green);margin:10px 0 14px}
+.sub{color:var(--mute);max-width:560px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;font:600 14px Manrope;cursor:pointer;color:var(--mute)}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(31,61,43,.5)}
+.card img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.card .b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .t{font-weight:700}.card .d{font-size:13px;color:var(--mute);flex:1}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.price{font:600 24px "Cormorant Garamond";color:var(--green)}
+.tag{position:absolute;top:12px;left:12px;background:var(--rose);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px}
+.imgbox{position:relative}
+.builder{background:var(--green);color:#f1efe8;border-radius:32px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.builder h2{color:#fff}.builder .sub{color:#c9d4cb}
+.opt{margin-top:22px}.opt>p{font-weight:700;margin-bottom:10px;font-size:15px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:10px 16px;font:600 14px Manrope;cursor:pointer}
+.seg button.on{background:#fff;color:var(--green);border-color:#fff}
+.qty{display:flex;align-items:center;gap:14px}
+.qty button{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:22px;cursor:pointer}
+.qty b{font:600 34px "Cormorant Garamond";min-width:48px;text-align:center}
+.summary{background:var(--paper);color:var(--ink);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;align-self:start}
+.summary .line{display:flex;justify-content:space-between;font-size:15px;border-bottom:1px dashed var(--line);padding-bottom:10px}
+.summary .total{font:600 44px "Cormorant Garamond";color:var(--green)}
+.summary input,.summary select{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:500 15px Manrope;background:#fff}
+.note{font-size:12px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.step:before{counter-increment:s;content:"0" counter(s);font:600 40px "Cormorant Garamond";color:var(--rose)}
+.step b{display:block;margin:8px 0 6px;color:var(--green)}.step p{font-size:14px;color:var(--mute)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.rev q{display:block;font:500 22px/1.3 "Cormorant Garamond";color:var(--green);margin:10px 0 14px;quotes:"«" "»"}
+.rev small{color:var(--mute)}
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:stretch}
+.visit .info{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:32px;display:flex;flex-direction:column;gap:16px}
+.visit iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:var(--r);filter:saturate(.8)}
+footer{padding:36px 0 110px;font-size:13px;color:var(--mute);text-align:center}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:700;text-decoration:none;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);display:flex;gap:8px;align-items:center}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+@media (max-width:900px){
+ .links{display:none}.hero{grid-template-columns:1fr;padding-top:28px;gap:30px}.hero-img{order:-1}
+ .hero-img img{aspect-ratio:4/3.6;border-radius:160px 160px var(--r) var(--r)}.rating{left:12px;bottom:14px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:12px}.builder{grid-template-columns:1fr;padding:28px 20px;border-radius:24px}
+ .steps,.reviews{grid-template-columns:1fr 1fr}.visit{grid-template-columns:1fr}section{padding:52px 0}
+ .promises{grid-template-columns:1fr 1fr 1fr}.promise{padding:10px}.promise b{font-size:13px}.promise span{font-size:11px}
+}
+@media (max-width:520px){.steps,.reviews{grid-template-columns:1fr}.card .b{padding:10px 12px 12px}.price{font-size:20px}.nav .btn{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-макет сайта от веб-студии ESPADA для «Земфира». Цены и тексты условные — <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a></div>
+<header><div class="wrap nav">
+  <a class="logo serif" href="#">Земфира<small>салон цветов · 24/7</small></a>
+  <nav class="links"><a href="#catalog">Букеты</a><a href="#builder">Собрать букет</a><a href="#delivery">Доставка</a><a href="#visit">Адрес</a></nav>
+  <a class="btn btn-wa btn-sm" data-wa="Здравствуйте! Хочу заказать букет">Заказать в WhatsApp</a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div class="rv">
+    <span class="badge"><span class="dot"></span>Открыто круглосуточно — даже ночью</span>
+    <h1 class="serif">Цветы, которые <em>запоминают</em></h1>
+    <p class="lead">Авторские букеты и экзотические цветы на Жангельдина, 31. Выберите букет онлайн — доставим к нужному времени по Алматы, днём и ночью.</p>
+    <div class="cta">
+      <a class="btn btn-wa" href="#catalog">Выбрать букет</a>
+      <a class="btn btn-ghost" href="#builder">Собрать свой</a>
+    </div>
+    <div class="promises">
+      <div class="promise"><b>Фото до отправки</b><span>видите свой букет</span></div>
+      <div class="promise"><b>К точному времени</b><span>выбираете интервал</span></div>
+      <div class="promise"><b>24/7</b><span>заказ даже в 3 ночи</span></div>
+    </div>
+  </div>
+  <div class="hero-img rv">
+    <img src="img/hero.jpg" alt="Авторский букет">
+    <div class="rating"><div class="n">4.4</div><div><div class="stars">★★★★★</div><small>229 отзывов на Google Картах</small></div></div>
+  </div>
+</div>
+
+<section id="catalog"><div class="wrap">
+  <div class="head rv">
+    <div><div class="kicker">Каталог</div><h2 class="serif">Готовые букеты</h2><p class="sub">Цена указана сразу — без «напишите в директ». Нажмите «Заказать», и заказ придёт флористу в WhatsApp.</p></div>
+    <div class="chips" id="chips">
+      <button class="chip on" data-f="all">Все</button><button class="chip" data-f="birthday">День рождения</button>
+      <button class="chip" data-f="love">Любимой</button><button class="chip" data-f="exotic">Экзотика</button><button class="chip" data-f="budget">До 15 000 ₸</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="builder"><div class="wrap">
+  <div class="builder rv">
+    <div>
+      <div class="kicker" style="color:#f0b4c1">Конструктор</div>
+      <h2 class="serif">Соберите свой букет</h2>
+      <p class="sub">Как в салоне: выбираете цветы, количество и упаковку — флорист соберёт и пришлёт фото перед отправкой.</p>
+      <div class="opt"><p>Цветы</p><div class="seg" id="flower"></div></div>
+      <div class="opt"><p>Количество</p><div class="qty"><button id="minus">−</button><b id="count">15</b><button id="plus">+</button></div></div>
+      <div class="opt"><p>Упаковка</p><div class="seg" id="wrapsel"></div></div>
+    </div>
+    <div class="summary">
+      <div class="line"><span>Цветы</span><b id="sFlower"></b></div>
+      <div class="line"><span>Количество</span><b id="sCount"></b></div>
+      <div class="line"><span>Упаковка</span><b id="sWrap"></b></div>
+      <div><span class="note">Итого</span><div class="total" id="total"></div></div>
+      <select id="slot"><option>Доставка: как можно скорее</option><option>Сегодня 12:00–14:00</option><option>Сегодня 14:00–16:00</option><option>Сегодня 18:00–20:00</option><option>Ночью, к 00:00</option><option>Самовывоз с Жангельдина, 31</option></select>
+      <input id="card" placeholder="Текст открытки (по желанию)">
+      <a class="btn btn-wa" id="orderBuilt">Отправить заказ в WhatsApp</a>
+      <span class="note">Цены условные — для демонстрации.</span>
+    </div>
+  </div>
+</div></section>
+
+<section id="delivery"><div class="wrap">
+  <div class="rv"><div class="kicker">Как это работает</div><h2 class="serif">От заказа до улыбки</h2></div>
+  <div class="steps" style="margin-top:26px">
+    <div class="step rv"><b>Выбираете</b><p>Готовый букет из каталога или собираете свой в конструкторе.</p></div>
+    <div class="step rv"><b>Пишете в WhatsApp</b><p>Заказ приходит флористу сразу с ценой, адресом и временем.</p></div>
+    <div class="step rv"><b>Получаете фото</b><p>Перед отправкой присылаем фото готового букета на согласование.</p></div>
+    <div class="step rv"><b>Доставляем вовремя</b><p>Курьер привезёт к выбранному интервалу — или к полуночи.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="rv"><div class="kicker">Отзывы с Google Карт</div><h2 class="serif">Говорят клиенты</h2></div>
+  <div class="reviews" style="margin-top:26px">
+    <div class="rev rv"><div class="stars">★★★★★</div><q>Таких необычно-красивых композиций я не видела ни в одном цветочном.</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="stars">★★★★★</div><q>Очень радует, что вы работаете и ночью, иногда впопыхах заказываем.</q><small>Отзыв на Google Картах</small></div>
+    <div class="rev rv"><div class="stars">★★★★★</div><q>Шикарный салон цветов. Большой ассортимент экзотики, флористы высшей категории.</q><small>Отзыв на Google Картах</small></div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+  <div class="info rv">
+    <div class="kicker">Приходите в салон</div>
+    <h2 class="serif">Жангельдина, 31</h2>
+    <p class="sub">Можно выбрать цветы самому или доверить букет флористу. Вазы, открытки и подарки — на месте.</p>
+    <p><b>Работаем круглосуточно</b><br><span class="note">без выходных</span></p>
+    <p><b>+7 778 004 40 21</b></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-wa" data-wa="Здравствуйте! Хочу заказать букет">Написать в WhatsApp</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Земфира+Жангельдина+31+Алматы" target="_blank">Маршрут</a></div>
+  </div>
+  <iframe class="rv" loading="lazy" src="https://www.google.com/maps?q=%D0%96%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D0%B4%D0%B8%D0%BD%D0%B0%2031%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B&output=embed" title="Карта"></iframe>
+</div></section>
+</main>
+
+<footer>© Земфира, салон цветов · Алматы<br>Демо-макет: веб-студия <a href="https://scroll94.github.io/ESPADA.WEB/" target="_blank">ESPADA</a> · фото Unsplash · цены условные</footer>
+<a class="fab" data-wa="Здравствуйте! Хочу заказать букет">💬 WhatsApp</a>
+
+<script>
+const WA='77780044021';
+const wa=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank'});
+const fmt=n=>n.toLocaleString('ru-RU')+' ₸';
+const items=[
+ {n:'Нежность',d:'Розовые розы и кустовые розы в крафте',p:18500,img:'b1',f:['birthday','love']},
+ {n:'Классика',d:'Красные розы с гипсофилой',p:24000,img:'b2',f:['love'],tag:'Хит'},
+ {n:'Пионы',d:'Сезонные пионы, 9 шт',p:32000,img:'b3',f:['love','birthday']},
+ {n:'Весна',d:'Тюльпаны двух оттенков',p:12500,img:'b4',f:['budget','birthday']},
+ {n:'Праздник',d:'Яркий микс для дня рождения',p:14900,img:'b5',f:['birthday','budget']},
+ {n:'Лесная поляна',d:'Композиция с протеей и зеленью',p:29000,img:'b6',f:['exotic']},
+ {n:'Протеи',d:'Экзотика из ЮАР, 7 шт',p:41000,img:'b7',f:['exotic'],tag:'Экзотика'},
+ {n:'Сирень и пионы',d:'Сиреневые пионы на тёмном',p:27500,img:'b8',f:['love','exotic']},
+];
+const grid=document.getElementById('grid');
+function render(f){grid.innerHTML=items.filter(i=>f==='all'||i.f.includes(f)).map(i=>`
+ <article class="card"><div class="imgbox"><img src="img/${i.img}.jpg" alt="${i.n}" loading="lazy">${i.tag?`<span class="tag">${i.tag}</span>`:''}</div>
+ <div class="b"><div class="t">${i.n}</div><div class="d">${i.d}</div>
+ <div class="row"><span class="price">${fmt(i.p)}</span><a class="btn btn-wa btn-sm" target="_blank" href="${wa(`Здравствуйте! Хочу заказать букет «${i.n}» (${fmt(i.p)}).`)}">Заказать</a></div></div></article>`).join('')}
+render('all');
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));render(b.dataset.f)});
+const flowers=[['Розы',1100],['Пионы',2600],['Тюльпаны',700],['Хризантемы',650],['Микс флориста',900]];
+const wraps=[['Крафт',2000],['Корейская плёнка',3500],['Шляпная коробка',7000],['Корзина',9000]];
+let fi=0,wi=0,count=15;
+function seg(id,arr,get,set){const el=document.getElementById(id);el.innerHTML=arr.map((a,i)=>`<button class="${i===get()?'on':''}" data-i="${i}">${a[0]}</button>`).join('');el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(+b.dataset.i);seg(id,arr,get,set);calc()}}
+function calc(){const t=flowers[fi][1]*count+wraps[wi][1];sFlower.textContent=flowers[fi][0];sCount.textContent=count+' шт';sWrap.textContent=wraps[wi][0];total.textContent=fmt(t);countEl.textContent=count;
+ orderBuilt.href=wa(`Здравствуйте! Хочу собрать букет: ${flowers[fi][0]}, ${count} шт, упаковка «${wraps[wi][0]}». Итого по сайту ${fmt(t)}. ${slot.value}.${card.value?' Текст открытки: '+card.value:''}`);orderBuilt.target='_blank'}
+const countEl=document.getElementById('count');
+seg('flower',flowers,()=>fi,v=>fi=v);seg('wrapsel',wraps,()=>wi,v=>wi=v);
+minus.onclick=()=>{count=Math.max(3,count-2);calc()};plus.onclick=()=>{count=Math.min(101,count+2);calc()};
+slot.onchange=calc;card.oninput=calc;calc();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
